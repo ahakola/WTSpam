@@ -7,5 +7,6 @@ embedded-libraries:
   - LibDBIcon-1.0
 
 ignore:
+  - LibStub/tests
   - LICENSE.md
   - README.md
